@@ -18,6 +18,7 @@ export function useSocket() {
 
   useEffect(() => {
     const socketInstance = io(process.env.NEXT_PUBLIC_SOCKET_URL || 'http://localhost:3001')
+    console.log(socketInstance)
     socketRef.current = socketInstance
     setSocket(socketInstance)
 
